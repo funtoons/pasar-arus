@@ -4,6 +4,8 @@
 [![rank](https://make.fun/badge/best-card-game-20261218-0000/funtoons/pasar-arus/rank.svg)](https://make.fun/c/best-card-game-20261218-0000)
 [![reward](https://make.fun/badge/best-card-game-20261218-0000/funtoons/pasar-arus/reward.svg)](https://make.fun/c/best-card-game-20261218-0000)
 
+Entered in make.fun's [best card game bounty](https://make.fun/bounty/best-card-game-20261218-0000).
+
 A river-market card duel. The current (**roda arus**) doubles one suit and
 halves its opposite — and **every card you play turns the wheel toward its
 suit**, repricing every card that follows, for you and for the rival who
